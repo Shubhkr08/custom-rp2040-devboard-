@@ -1,4 +1,4 @@
-# RP2040-DevBoard
+# Custom RP2040-DevBoard
 I made a custom devboard based on RP2040 chip ,it has a USB type C  and the design utilizes most of its gpio pins , I did the Schematic and PCB design in Kicad and renders in Fusion.
 ## Overview
 I started by looking at the guide project and did the schematics , choose the particular footprint as per guided and ended up with a proper schematics which acted as the base to the project,
